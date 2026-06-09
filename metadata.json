@@ -1,0 +1,6 @@
+{
+  "name": "KGKP Consultancy",
+  "description": "A premium modern financial and business consultancy firm landing page built with modern React and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
